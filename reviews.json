@@ -1,6 +1,19 @@
 {
   "reviews": [
     {
+      "reviewId": "AbFvOqlHntM4-cq8sXurcxYt1RF8eQRcMcZ3rUksqeuBdZlfPWmz8AUcIVmXRF8oSkZ6XVFnt2YxvQ",
+      "reviewer": {
+        "profilePhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWX7r7lJoG-JmlUtxthsDHhuruYVHteRQBdOwLEObpheP3WcnvJ=s120-c-rp-mo-br100",
+        "displayName": "Ryan Martin"
+      },
+      "starRating": "FIVE",
+      "comment": "Class bar to sit and watch the football or just have a few pints, staff were very welcoming and friendly. Great place to pop into if your in Plovdiv",
+      "createTime": "2026-11-30T13:36:47.879201Z",
+      "updateTime": "2026-11-30T13:36:47.879201Z",
+      "name": "accounts/101677421656940434465/locations/5539085456771268238/reviews/AbFvOqlHntM4-cq8sXurcxYt1RF8eQRcMcZ3rUksqeuBdZlfPWmz8AUcIVmXRF8oSkZ6XVFnt2YxvQ",
+      "reviewReplyUrl": "https://business.google.com/n/5539085456771268238/reviews/Ci9DQUlRQUNvZENodHljRjlvT21NemJXdE5hbU5LU3pSbVZVazJWbmhqVDNSSmFuYxAB"
+    },
+    {
       "reviewId": "AbFvOqn4ztMpXcGNU90LWGBOc1rlibibrINxoC7SqND_SuEOvby5LRrkppPwYy2yODTYE3r0G7K_DA",
       "reviewer": {
         "profilePhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocJjj5e12VNTG2lZXDo9Iz13yy9zYBtRkx4tLozRDbpIRJ-mbA=s120-c-rp-mo-ba12-br100",
@@ -51,7 +64,7 @@
       "name": "accounts/101677421656940434465/locations/5539085456771268238/reviews/AbFvOqkZ935AuI50_PxdIln_tIpMTNYHoJh1E_2R3XDFHGEdEnOczgdpCbZS1bwOp5LRPBR2efWBZA",
       "reviewMediaItems": [
         {
-          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLdNpPYvcEGETJGw1DIoLUcJ83xzH5c-7aRewGNoFOJq3-7o-pNkV1v5-yU-wDT0vERGRhZjSh1HiGkngfC36dUzY3O3J1gEI--CHTP6gea84Ohc3oT75wCYAoublnRNNuBuH8coAeZSfwry=k-no"
+          "thumbnailUrl": "https://lh3.googleusercontent.com/grass-cs/AABkmLfLFnxPSOgTHZ_XOAYwzUVXXApUP-0-EIrzlaaD6UW7paRN2cE6yzy_XRpzwgfDsncetgb5u71C3qbB71buQ0ePYt__Nl7IyUMN7PrzBJTVTh7y4MUKxEkw1DPWhMKVf3KgDZBUekV5rBji=k-no"
         }
       ],
       "reviewReplyUrl": "https://business.google.com/n/5539085456771268238/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pkRGFrb3diV2d4YzB4dE5HWjZPWHBTYzNWNmNXYxAB"
@@ -628,21 +641,9 @@
       "updateTime": "2026-07-14T20:27:52.315258Z",
       "name": "accounts/101677421656940434465/locations/5539085456771268238/reviews/AbFvOqmZy2ipOWhGSdCXtKaY9Q7iZSTXnpHY6c7frPquoAbIsoTxYNpv1TkvokhETCyqc7vvPLSppw",
       "reviewReplyUrl": "https://business.google.com/n/5539085456771268238/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pGUFZGRnJkVTFhYW1kWk5HSjFZbmhNU2t0alJVRRAB"
-    },
-    {
-      "reviewId": "AbFvOqk2tXksBXU2_vqsItyri6lMa2HZxMpF6BpJROOzmkCZQz-cCViRebEpsmqkB0ASKF36fJvFOQ",
-      "reviewer": {
-        "profilePhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocL7lFiSVJNP3sbl2jSgeshPQRYK-sCyD5Ul549enuv9y17qRA=s120-c-rp-mo-br100",
-        "displayName": "Nadiia mokrenko"
-      },
-      "starRating": "FIVE",
-      "createTime": "2026-07-14T20:07:43.982111Z",
-      "updateTime": "2026-07-14T20:07:43.982111Z",
-      "name": "accounts/101677421656940434465/locations/5539085456771268238/reviews/AbFvOqk2tXksBXU2_vqsItyri6lMa2HZxMpF6BpJROOzmkCZQz-cCViRebEpsmqkB0ASKF36fJvFOQ",
-      "reviewReplyUrl": "https://business.google.com/n/5539085456771268238/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pKT1pIVjZSRW8xVlRoSlMwUmZSMXB0T0VGc2RrRRAB"
     }
   ],
   "averageRating": 5,
-  "totalReviewCount": 256,
-  "nextPageToken": "AEMIdWCPf1RSGn1C9V5HUo1nox_K7-6y8a5-8rZ1B1OByZu9uz2aNPnNtUfLDpHV11EB30UQABE-qS7DRVlFEpoFWh5nS01RxOETw4loq3DY1A76uI4Qib2mrTmZUfayhwv28pvcTDzTr52R5qx9Z6etnYZrznzCqA"
+  "totalReviewCount": 257,
+  "nextPageToken": "AEMIdWCPf1RSGn1C9V5HUo1nox_K7-6y8a5-8rZ1B1OByZu9uxX6r9_OXyMuU6NCNrhGFtwhtOVxEYwjIomN_7XWjt6SXonBdrAREUel6NE1FweCf9cAFA3663cRqQP5F1yhmRq0MjBqrHrepFGTR7KMhk6OQ4HjOw"
 }
