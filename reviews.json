@@ -1,6 +1,18 @@
 {
   "reviews": [
     {
+      "reviewId": "AbFvOqkYBIuBsfVZsaRFEhgJiW9Wx2rZJTawTB7WqzDyDQ2dnyWZNEPc2EZvUUKEibrE6mYJdo5V6g",
+      "reviewer": {
+        "profilePhotoUrl": "https://lh3.googleusercontent.com/a/ACg8ocIFeukaiOMLrHJlbrfDd396cqod5KlRKa-oipj6QKrvrvF1Cg=s120-c-rp-mo-br100",
+        "displayName": "TCL TV Throwaway"
+      },
+      "starRating": "FIVE",
+      "createTime": "2026-12-04T22:38:53.899048Z",
+      "updateTime": "2026-12-04T22:38:53.899048Z",
+      "name": "accounts/101677421656940434465/locations/5539085456771268238/reviews/AbFvOqkYBIuBsfVZsaRFEhgJiW9Wx2rZJTawTB7WqzDyDQ2dnyWZNEPc2EZvUUKEibrE6mYJdo5V6g",
+      "reviewReplyUrl": "https://business.google.com/n/5539085456771268238/reviews/Ci9DQUlRQUNvZENodHljRjlvT25CdmVIQk5halpaUzI1eVNIY3hlRkI0VkRsamNWRRAB"
+    },
+    {
       "reviewId": "AbFvOqlHntM4-cq8sXurcxYt1RF8eQRcMcZ3rUksqeuBdZlfPWmz8AUcIVmXRF8oSkZ6XVFnt2YxvQ",
       "reviewer": {
         "profilePhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjWX7r7lJoG-JmlUtxthsDHhuruYVHteRQBdOwLEObpheP3WcnvJ=s120-c-rp-mo-br100",
@@ -628,22 +640,9 @@
       "updateTime": "2026-07-14T20:27:56.597108Z",
       "name": "accounts/101677421656940434465/locations/5539085456771268238/reviews/AbFvOqmbs-0EICGUfnLs5MsyNRZcFwEapXXORK-Jn3edUXsw-4GMDAm5V6dYPP4xgIDCm0MKnkzmGQ",
       "reviewReplyUrl": "https://business.google.com/n/5539085456771268238/reviews/Ci9DQUlRQUNvZENodHljRjlvT21WNVRXcHlPR1k1U2tFMk5rcEljVmRhV0d0UGJYYxAB"
-    },
-    {
-      "reviewId": "AbFvOqmZy2ipOWhGSdCXtKaY9Q7iZSTXnpHY6c7frPquoAbIsoTxYNpv1TkvokhETCyqc7vvPLSppw",
-      "reviewer": {
-        "profilePhotoUrl": "https://lh3.googleusercontent.com/a-/ALV-UjVQbErRTHcyhHSyfVAbF3VaJuxIQLLgp5de9YZNjKK-7iQ5aeP6bA=s120-c-rp-mo-br100",
-        "displayName": "Ali Galal"
-      },
-      "starRating": "FIVE",
-      "comment": "The best 🔥🔥",
-      "createTime": "2026-07-14T20:27:52.315258Z",
-      "updateTime": "2026-07-14T20:27:52.315258Z",
-      "name": "accounts/101677421656940434465/locations/5539085456771268238/reviews/AbFvOqmZy2ipOWhGSdCXtKaY9Q7iZSTXnpHY6c7frPquoAbIsoTxYNpv1TkvokhETCyqc7vvPLSppw",
-      "reviewReplyUrl": "https://business.google.com/n/5539085456771268238/reviews/Ci9DQUlRQUNvZENodHljRjlvT2pGUFZGRnJkVTFhYW1kWk5HSjFZbmhNU2t0alJVRRAB"
     }
   ],
   "averageRating": 5,
-  "totalReviewCount": 257,
-  "nextPageToken": "ADO-wompXvAr9OFIleXdcQWpfjQNFbe8D_8s1v58YC1Xtr-s83hVYefH2xwPA0ekCItFtycNO6Xu21Q6a0JLj__XrF_27xlGw8wTSk2mi-2cXEC_vHIZKNS119af6vx4SA-L3Hs9O-Bs22FDtpcvLArG_TpRrqoiKw"
+  "totalReviewCount": 258,
+  "nextPageToken": "ADO-wompXvAr9OFIleXdcQWpfjQNFbe8D_8s1v58YC1Xtr-s8-FeCMiLPCtdg8TYrXVHfD2e1apbMT62N6HPknri_VAoz4YLW1IfRv7Q16KYU7PqhWowvKwv4xCzbtLlCQnk3KGuSP1agdv4W4xdIACfgjf_4h5Y0A"
 }
