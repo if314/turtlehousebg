@@ -508,8 +508,7 @@ fetch('events.json', { cache: 'no-store' })
     <script src="js/main.js"></script>
 
     <script>
-    (() => {
-        const wheel = document.getElementById('surprise-wheel');
+(async () => {        const wheel = document.getElementById('surprise-wheel');
         const button = document.getElementById('surprise-spin');
         const result = document.getElementById('surprise-result');
         if (!wheel || !button || !result) return;
@@ -517,21 +516,29 @@ fetch('events.json', { cache: 'no-store' })
         if (!ctx) return;
 
         // Read the current menu so future edits to drinks automatically update the wheel.
-        const getItems = (selector) => Array.from(document.querySelectorAll(selector))
-            .map(node => node.textContent.trim()).filter(Boolean);
-        const beerRows = Array.from(document.querySelectorAll('#tab-1 .col-lg-6'))
-            .filter(row => !/wine|prosecco/i.test(row.querySelector('h5 span')?.textContent || ''));
-        const beers = beerRows.map(row => {
-            const name = row.querySelector('h5 span')?.textContent.trim() || '';
-            const detail = row.querySelector('small')?.textContent || '';
-            const size = detail.match(/\b(300|330|440|500)\s*ml\b/i)?.[0] || '';
-            return [name, size].filter(Boolean).join(' ');
-        }).filter(Boolean);
-        const cocktails = getItems('#tab-2 .col-lg-6 h5 span:first-child').slice(0, 12);
-        const shots = getItems('#tab-2 .col-lg-6 h5 span:first-child').slice(12, 15);
-        const drinks = [...cocktails];
-        if (!drinks.length) { result.textContent = 'No drinks found in the menu.'; button.disabled = true; return; }
+       button.disabled = true;
+result.textContent = 'Loading cocktails...';
 
+const response = await fetch('menu.html');
+if (!response.ok) throw new Error('Menu unavailable');
+
+const html = await response.text();
+const menu = new DOMParser().parseFromString(html, 'text/html');
+
+const drinks = Array.from(
+    menu.querySelectorAll('#tab-2 .col-lg-6 h5 span:first-child')
+)
+.map(node => node.textContent.trim())
+.filter(Boolean)
+.slice(0, 12);
+
+if (!drinks.length) {
+    result.textContent = 'No cocktails found.';
+    return;
+}
+
+button.disabled = false;
+result.textContent = 'Ready to spin?';
         const colors = ['#26322d', '#355342', '#4d7354', '#71915f', '#b89a55', '#d0b56f'];
         const TAU = Math.PI * 2;
         const step = TAU / drinks.length;
@@ -581,7 +588,11 @@ fetch('events.json', { cache: 'no-store' })
             }
             requestAnimationFrame(frame);
         });
-    })();
+    })().catch(error => {
+        console.error(error);
+        document.getElementById('surprise-spin').disabled = true;
+        document.getElementById('surprise-result').textContent = 'Unable to load cocktails.';
+    });
     </script>
 </body>
 
