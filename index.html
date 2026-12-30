@@ -526,8 +526,7 @@ const html = await response.text();
 const menu = new DOMParser().parseFromString(html, 'text/html');
 
 const drinks = Array.from(
-    menu.querySelectorAll('#tab-2 .col-lg-6 h5 span:first-child')
-)
+menu.querySelectorAll('#tab-2 .menu-item-heading span:first-child'))
 .map(node => node.textContent.trim())
 .filter(Boolean)
 .slice(0, 12);
